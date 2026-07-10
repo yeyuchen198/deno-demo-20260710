@@ -1,0 +1,19 @@
+{
+  "name": "@local/deno-anytls",
+  "version": "0.1.0",
+  "exports": "./src/mod.js",
+  "tasks": {
+    "start": "deno run --unstable-net --allow-net --allow-read --allow-env src/deno_main.js",
+    "test": "deno run tests/core_smoke.js"
+  },
+  "fmt": {
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": false
+  },
+  "lint": {
+    "rules": {
+      "exclude": ["no-explicit-any"]
+    }
+  }
+}

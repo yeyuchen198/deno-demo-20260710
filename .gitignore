@@ -1,0 +1,6 @@
+.env
+*.log
+node_modules/
+.wrangler/
+.dev.vars
+certs/
