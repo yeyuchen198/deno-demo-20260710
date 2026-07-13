@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "exports": "./src/mod.js",
   "tasks": {
-    "start": "deno run --unstable-net --allow-net --allow-read --allow-env src/deno_main.js",
+    "start": "deno run --unstable-net --allow-net --allow-read --allow-env src/deno_main.js --password integration-password --host 0.0.0.0 --port 3000 --udp-policy forward",
     "test": "deno run tests/core_smoke.js"
   },
   "fmt": {
