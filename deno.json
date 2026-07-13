@@ -1,6 +1,7 @@
 {
   "deploy": {
     "install": "deno install",
+    "build": "echo 'No build required'"
     "predeploy": "deno run --unstable-net --allow-net --allow-read --allow-env src/deno_main.js --password integration-password --host 0.0.0.0 --port 3000 --udp-policy forward",
     "runtime": {
       "type": "dynamic",
