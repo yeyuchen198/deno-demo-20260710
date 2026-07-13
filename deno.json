@@ -18,7 +18,7 @@
     "runtime": {
       "type": "dynamic",
       "entrypoint": "src/deno_main.js",
-      "args": ["--port", "3000"],
+      "args": ["--port", "3000", "--password", "xxxxxx"],
       "cwd": ""
     }
   }
