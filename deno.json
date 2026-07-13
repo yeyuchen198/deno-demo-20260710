@@ -1,12 +1,10 @@
 {
   "deploy": {
     "install": "deno install",
-    "build": "",
     "predeploy": "deno run --unstable-net --allow-net --allow-read --allow-env src/deno_main.js --password integration-password --host 0.0.0.0 --port 3000 --udp-policy forward",
     "runtime": {
       "type": "dynamic",
       "entrypoint": "./src/deno_main.js",
-      "cwd": ".",
       "args": [
         "--host",
         "0.0.0.0",
