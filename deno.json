@@ -18,10 +18,10 @@
     "runtime": {
       "type": "dynamic",
       "entrypoint": "src/deno_main.js",
-      "args": ["--port", "3000", "--password", "xxxxxx"],
+      "args": ["--port", "3000", "--password", "integration-password"],
       "cwd": ""
     }
-  }
+  },
   "lint": {
     "rules": {
       "exclude": ["no-explicit-any"]
